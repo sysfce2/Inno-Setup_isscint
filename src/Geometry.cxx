@@ -8,6 +8,7 @@
 #include <cstdint>
 #include <cmath>
 
+#include <compare>
 #include <algorithm>
 
 #include "Geometry.h"
@@ -15,7 +16,7 @@
 namespace {
 
 constexpr unsigned int Mixed(unsigned char a, unsigned char b, double proportion) noexcept {
-	return static_cast<unsigned int>(a + proportion * (b - a));
+	return static_cast<unsigned int>(a + (proportion * (b - a)));
 }
 
 }

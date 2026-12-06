@@ -13,6 +13,7 @@
 #include <cmath>
 
 #include <stdexcept>
+#include <compare>
 #include <string>
 #include <string_view>
 #include <vector>
@@ -106,7 +107,6 @@ EditModel::EditModel() : braces{} {
 	bidirectional = Bidirectional::Disabled;
 	foldFlags = FoldFlag::None;
 	foldDisplayTextStyle = FoldDisplayTextStyle::Hidden;
-	hotspot = Range(Sci::invalidPosition);
 	hotspotSingleLine = true;
 	hoverIndicatorPos = Sci::invalidPosition;
 	wrapWidth = LineLayout::wrapWidthInfinite;
